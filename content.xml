@@ -1,0 +1,1110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261208213246HV9AFV</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261208213246S61912</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Wonder Women</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>en</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796759552534</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty><key>pp_author</key><value>Esther García Castillero</value></odeProperty>
+  <odeProperty><key>pp_description</key><value>An interdisciplinary project for Year 10 (4º ESO) about women who changed science, sport and music.</value></odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>c1469eec-32d0-4eb6-8e8d-8b3b41640873</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Wonder Women</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Wonder Women</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Wonder Women</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>c1469eec-32d0-4eb6-8e8d-8b3b41640873</odePageId>
+      <odeBlockId>block-mxf4pj0p-ktp5sd777</odeBlockId>
+      <blockName>Wonder Women</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c1469eec-32d0-4eb6-8e8d-8b3b41640873</odePageId>
+          <odeBlockId>block-mxf4pj0p-ktp5sd777</odeBlockId>
+          <odeIdeviceId>idevice-1796760329352-7yhjn8fat</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <img src="wonder-women-cover.png" alt="A scientist, a football player and a composer in three museum galleries." width="1536" height="1024" style="display: block; width: 100%; height: auto; border-radius: 12px;" />
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796760329352-7yhjn8fat","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<img src=\"wonder-women-cover.png\" alt=\"A scientist, a football player and a composer in three museum galleries.\" width=\"1536\" height=\"1024\" style=\"display: block; width: 100%; height: auto; border-radius: 12px;\" />","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxf49j6q-rgtdyi86x</odePageId>
+  <odeParentPageId>c1469eec-32d0-4eb6-8e8d-8b3b41640873</odeParentPageId>
+  <pageName>Presentation</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentation</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxf49j6q-rgtdyi86x</odePageId>
+      <odeBlockId>block-mxf4qhxn-cnez78104</odeBlockId>
+      <blockName>Learning objectives</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf49j6q-rgtdyi86x</odePageId>
+          <odeBlockId>block-mxf4qhxn-cnez78104</odeBlockId>
+          <odeIdeviceId>idevice-1796760374602-lgin8hbnv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<p>Which women have changed science, music or sport? In <strong>Wonder Women</strong>, you’ll explore their stories and share them in a <strong>digital museum</strong> that you’ll build together as a class.</p>
+<p>By the end of the project, you’ll be able to:</p>
+<ul>
+<li>Explain what the woman you research achieved, what challenges she faced and why her work still matters.</li>
+<li>Research as a team, compare reliable sources and check any facts suggested by AI.</li>
+<li>Tell her story in short texts and create a glossary in English, Spanish and French.</li>
+<li>Show her achievements in an infographic and bring her story to life through an imagined interview based on real events, a podcast or a short video.</li>
+<li>Present your contribution to the museum, give other teams helpful feedback and think about how to give these women’s achievements more recognition.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796760374602-lgin8hbnv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Which women have changed science, music or sport? In <strong>Wonder Women</strong>, you’ll explore their stories and share them in a <strong>digital museum</strong> that you’ll build together as a class.</p>\n<p>By the end of the project, you’ll be able to:</p>\n<ul>\n<li>Explain what the woman you research achieved, what challenges she faced and why her work still matters.</li>\n<li>Research as a team, compare reliable sources and check any facts suggested by AI.</li>\n<li>Tell her story in short texts and create a glossary in English, Spanish and French.</li>\n<li>Show her achievements in an infographic and bring her story to life through an imagined interview based on real events, a podcast or a short video.</li>\n<li>Present your contribution to the museum, give other teams helpful feedback and think about how to give these women’s achievements more recognition.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxf49j6q-rgtdyi86x</odePageId>
+      <odeBlockId>block-mxf4rlnc-ybiqxmjp3</odeBlockId>
+      <blockName>CANVA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf49j6q-rgtdyi86x</odePageId>
+          <odeBlockId>block-mxf4rlnc-ybiqxmjp3</odeBlockId>
+          <odeIdeviceId>idevice-1796760426071-xtrht53lm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<p>The project lasts <strong>seven sessions</strong>. At the start of each session, check the timeline to see what you need to do and share out the tasks. Before you finish, check what you’ve completed and write down what you still need to do.</p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;">
+  <iframe title="Wonder Women project timeline" loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" src="https://www.canva.com/design/DAHcsjVpJVg/iYTNZ0pHqtJhvhZiqn2Pdw/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen"></iframe>
+</div>
+<p><a href="https://www.canva.com/design/DAHcsjVpJVg/iYTNZ0pHqtJhvhZiqn2Pdw/view?utm_content=DAHcsjVpJVg&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Open the timeline in Canva (new tab)</a>. Designed by Esther García Castillero.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796760426071-xtrht53lm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>The project lasts <strong>seven sessions</strong>. At the start of each session, check the timeline to see what you need to do and share out the tasks. Before you finish, check what you’ve completed and write down what you still need to do.</p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.25%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\">\n  <iframe title=\"Wonder Women project timeline\" loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" src=\"https://www.canva.com/design/DAHcsjVpJVg/iYTNZ0pHqtJhvhZiqn2Pdw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\"></iframe>\n</div>\n<p><a href=\"https://www.canva.com/design/DAHcsjVpJVg/iYTNZ0pHqtJhvhZiqn2Pdw/view?utm_content=DAHcsjVpJVg&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">Open the timeline in Canva (new tab)</a>. Designed by Esther García Castillero.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxf4xpmf-1b39ubdaz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Session 1 – Do you know these women?</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Session 1 – Do you know these women?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Session 1 – Do you know these women?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxf4xpmf-1b39ubdaz</odePageId>
+      <odeBlockId>block-mxf4y8l0-8or59ze5w</odeBlockId>
+      <blockName>What to do</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf4xpmf-1b39ubdaz</odePageId>
+          <odeBlockId>block-mxf4y8l0-8or59ze5w</odeBlockId>
+          <odeIdeviceId>idevice-1796760735731-q5fcait6c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<div class="ww-session-intro">
+<figure><img src="../service-pnp-ppmsca-12500-12512r.jpg" alt="Illustration of a woman on horseback leading the 1913 women’s suffrage march." style="display: block; width: 100%; height: auto;" /><figcaption style="font-size: .8em;">1913 suffrage march. <a href="https://www.loc.gov/pictures/resource/ppmsca.12512/" target="_blank" rel="noopener">Library of Congress</a></figcaption></figure>
+<p>How many women who changed science, sport or music can you name? Today you’ll watch short videos, then use what you learn to identify three women and discuss their achievements.</p>
+</div>
+<h2>1. Watch and take notes</h2>
+<p>Open the video boxes one at a time and play each clip. If a player is unavailable, use the YouTube link below it. For each clip you watch, write down a name, an achievement and one detail that surprised you. Turn on English captions if you need them.</p>
+
+<div class="ww-video-list">
+<details style="margin: 0.75rem 0; padding: 0.75rem; border: 1px solid #767676; border-radius: 0.4rem;">
+<summary style="cursor: pointer;"><strong>Science — Rosalind Franklin and DNA</strong></summary>
+<p>What evidence did Franklin’s work provide about DNA?</p>
+<iframe title="Rosalind Franklin: DNA’s unsung hero (TED-Ed)" src="https://www.youtube.com/embed/BIP0lYrdirI" width="640" height="360" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" style="display: block; width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 9; margin: 0.75rem 0; border: 0; border-radius: 8px;"></iframe>
+<p><a href="https://www.youtube.com/watch?v=BIP0lYrdirI" target="_blank" rel="noopener">Watch the video on YouTube (new tab)</a>. Source: TED-Ed.</p>
+</details>
+<details style="margin: 0.75rem 0; padding: 0.75rem; border: 1px solid #767676; border-radius: 0.4rem;">
+<summary style="cursor: pointer;"><strong>Sport — Julie Foudy and the 1999 Women’s World Cup</strong></summary>
+<p>What does Julie Foudy remember about the tournament?</p>
+<iframe title="Julie Foudy on the 1999 Women’s World Cup (PBS)" src="https://www.youtube.com/embed/ENU7ExfCob0" width="640" height="360" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" style="display: block; width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 9; margin: 0.75rem 0; border: 0; border-radius: 8px;"></iframe>
+<p><a href="https://www.youtube.com/watch?v=ENU7ExfCob0" target="_blank" rel="noopener">Watch the video on YouTube (new tab)</a>. Source: PBS Groundbreakers.</p>
+</details>
+<details style="margin: 0.75rem 0; padding: 0.75rem; border: 1px solid #767676; border-radius: 0.4rem;">
+<summary style="cursor: pointer;"><strong>Music — Florence Price’s String Quartet No. 2</strong></summary>
+<p>Listen to the first minute. What do you notice about the music? Think about the mood, rhythm or instruments.</p>
+<iframe title="Florence Price: String Quartet No. 2 (New England Conservatory)" src="https://www.youtube.com/embed/DYu5eANh_x0" width="640" height="360" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" style="display: block; width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 9; margin: 0.75rem 0; border: 0; border-radius: 8px;"></iframe>
+<p><a href="https://www.youtube.com/watch?v=DYu5eANh_x0" target="_blank" rel="noopener">Watch the video on YouTube (new tab)</a>. Source: New England Conservatory.</p>
+</details>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796760735731-q5fcait6c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"ww-session-intro\">\n<figure><img src=\"../service-pnp-ppmsca-12500-12512r.jpg\" alt=\"Illustration of a woman on horseback leading the 1913 women’s suffrage march.\" style=\"display: block; width: 100%; height: auto;\" /><figcaption style=\"font-size: .8em;\">1913 suffrage march. <a href=\"https://www.loc.gov/pictures/resource/ppmsca.12512/\" target=\"_blank\" rel=\"noopener\">Library of Congress</a></figcaption></figure>\n<p>How many women who changed science, sport or music can you name? Today you’ll watch short videos, then use what you learn to identify three women and discuss their achievements.</p>\n</div>\n<h2>1. Watch and take notes</h2>\n<p>Open the video boxes one at a time and play each clip. If a player is unavailable, use the YouTube link below it. For each clip you watch, write down a name, an achievement and one detail that surprised you. Turn on English captions if you need them.</p>\n\n<div class=\"ww-video-list\">\n<details style=\"margin: 0.75rem 0; padding: 0.75rem; border: 1px solid #767676; border-radius: 0.4rem;\">\n<summary style=\"cursor: pointer;\"><strong>Science — Rosalind Franklin and DNA</strong></summary>\n<p>What evidence did Franklin’s work provide about DNA?</p>\n<iframe title=\"Rosalind Franklin: DNA’s unsung hero (TED-Ed)\" src=\"https://www.youtube.com/embed/BIP0lYrdirI\" width=\"640\" height=\"360\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"allowfullscreen\" style=\"display: block; width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 9; margin: 0.75rem 0; border: 0; border-radius: 8px;\"></iframe>\n<p><a href=\"https://www.youtube.com/watch?v=BIP0lYrdirI\" target=\"_blank\" rel=\"noopener\">Watch the video on YouTube (new tab)</a>. Source: TED-Ed.</p>\n</details>\n<details style=\"margin: 0.75rem 0; padding: 0.75rem; border: 1px solid #767676; border-radius: 0.4rem;\">\n<summary style=\"cursor: pointer;\"><strong>Sport — Julie Foudy and the 1999 Women’s World Cup</strong></summary>\n<p>What does Julie Foudy remember about the tournament?</p>\n<iframe title=\"Julie Foudy on the 1999 Women’s World Cup (PBS)\" src=\"https://www.youtube.com/embed/ENU7ExfCob0\" width=\"640\" height=\"360\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"allowfullscreen\" style=\"display: block; width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 9; margin: 0.75rem 0; border: 0; border-radius: 8px;\"></iframe>\n<p><a href=\"https://www.youtube.com/watch?v=ENU7ExfCob0\" target=\"_blank\" rel=\"noopener\">Watch the video on YouTube (new tab)</a>. Source: PBS Groundbreakers.</p>\n</details>\n<details style=\"margin: 0.75rem 0; padding: 0.75rem; border: 1px solid #767676; border-radius: 0.4rem;\">\n<summary style=\"cursor: pointer;\"><strong>Music — Florence Price’s String Quartet No. 2</strong></summary>\n<p>Listen to the first minute. What do you notice about the music? Think about the mood, rhythm or instruments.</p>\n<iframe title=\"Florence Price: String Quartet No. 2 (New England Conservatory)\" src=\"https://www.youtube.com/embed/DYu5eANh_x0\" width=\"640\" height=\"360\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"allowfullscreen\" style=\"display: block; width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 9; margin: 0.75rem 0; border: 0; border-radius: 8px;\"></iframe>\n<p><a href=\"https://www.youtube.com/watch?v=DYu5eANh_x0\" target=\"_blank\" rel=\"noopener\">Watch the video on YouTube (new tab)</a>. Source: New England Conservatory.</p>\n</details>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxf4xpmf-1b39ubdaz</odePageId>
+      <odeBlockId>block-220a1204dd174acd84a85f4d29f2e568</odeBlockId>
+      <blockName>Quiz and reflection</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf4xpmf-1b39ubdaz</odePageId>
+          <odeBlockId>block-220a1204dd174acd84a85f4d29f2e568</odeBlockId>
+          <odeIdeviceId>idevice-35b57eaeb3814f04b2e3c362dbb260f7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<h2>2. Who am I?</h2>
+<p>Look at each portrait and read the clues. Choose a name from each list, then select <strong>Check answers</strong>. You can change your choices and try again.</p>
+<div id="wonder-women-quiz">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1rem;">
+<div data-answer="Rosalind Franklin" style="display: flex; flex-direction: column; padding: 1rem; border: 1px solid #767676; border-radius: .4rem;">
+<h3>Portrait 1</h3>
+<img src="../960px-Rosalind-franklin-in-paris.jpg" alt="Portrait 1" style="display: block; width: 100%; height: 12rem; object-fit: contain; object-position: center; background-color: #f3f4f6; border-radius: .25rem;" loading="lazy" />
+<p>I used X-rays to study DNA. My research helped scientists understand its double-helix structure.</p>
+<label for="wonder-women-answer-1" style="margin-top: auto;">Choose a name for portrait 1</label>
+<select id="wonder-women-answer-1" style="width: 100%;"><option value="">Select a name</option><option value="Florence Price">Florence Price</option><option value="Julie Foudy">Julie Foudy</option><option value="Rosalind Franklin">Rosalind Franklin</option></select>
+<p class="answer-feedback" aria-live="polite"></p>
+</div>
+<div data-answer="Julie Foudy" style="display: flex; flex-direction: column; padding: 1rem; border: 1px solid #767676; border-radius: .4rem;">
+<h3>Portrait 2</h3>
+<img src="../Julie_Foudy_cropped.jpg" alt="Portrait 2" style="display: block; width: 100%; height: 12rem; object-fit: contain; object-position: center; background-color: #f3f4f6; border-radius: .25rem;" loading="lazy" />
+<p>I played midfield for the United States and helped my team win the 1999 Women’s World Cup.</p>
+<label for="wonder-women-answer-2" style="margin-top: auto;">Choose a name for portrait 2</label>
+<select id="wonder-women-answer-2" style="width: 100%;"><option value="">Select a name</option><option value="Florence Price">Florence Price</option><option value="Julie Foudy">Julie Foudy</option><option value="Rosalind Franklin">Rosalind Franklin</option></select>
+<p class="answer-feedback" aria-live="polite"></p>
+</div>
+<div data-answer="Florence Price" style="display: flex; flex-direction: column; padding: 1rem; border: 1px solid #767676; border-radius: .4rem;">
+<h3>Portrait 3</h3>
+<img src="../Composer_Florence_Price.jpg" alt="Portrait 3" style="display: block; width: 100%; height: 12rem; object-fit: contain; object-position: center; background-color: #f3f4f6; border-radius: .25rem;" loading="lazy" />
+<p>I wrote symphonies and chamber music. In 1933, the Chicago Symphony Orchestra performed my First Symphony.</p>
+<label for="wonder-women-answer-3" style="margin-top: auto;">Choose a name for portrait 3</label>
+<select id="wonder-women-answer-3" style="width: 100%;"><option value="">Select a name</option><option value="Florence Price">Florence Price</option><option value="Julie Foudy">Julie Foudy</option><option value="Rosalind Franklin">Rosalind Franklin</option></select>
+<p class="answer-feedback" aria-live="polite"></p>
+</div>
+</div>
+<p style="margin-top: 1rem;"><button type="button" class="btn btn-primary" onclick="const quiz = this.closest(&#x27;#wonder-women-quiz&#x27;);
+let score = 0;
+for (const card of quiz.querySelectorAll(&#x27;[data-answer]&#x27;)) {
+  const choice = card.querySelector(&#x27;select&#x27;).value;
+  const correct = choice === card.dataset.answer;
+  if (correct) score++;
+  card.querySelector(&#x27;.answer-feedback&#x27;).textContent = correct ? &#x27;Correct!&#x27; : choice ? &#x27;Try again.&#x27; : &#x27;Choose a name.&#x27;;
+}
+quiz.querySelector(&#x27;.quiz-score&#x27;).textContent = score + &#x27; out of 3 correct.&#x27;;">Check answers</button></p>
+<p class="quiz-score" role="status"></p>
+</div>
+<h2>3. Discuss and reflect</h2>
+<p>Which achievement was new to you? Why do some women’s achievements get less attention? What could we do to make one of these women’s stories better known? Share an example, listen to your classmates and build on their ideas.</p>
+<p>Before you leave, write one sentence in English naming a woman you learned about and explaining why her achievement matters.</p>
+<details><summary>Photo credits</summary><ul><li><a href="https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg" target="_blank" rel="noopener">Portrait 1 source</a> — Cold Spring Harbor Laboratory (CC BY-SA 4.0).</li><li><a href="https://commons.wikimedia.org/wiki/File:Julie_Foudy_cropped.jpg" target="_blank" rel="noopener">Portrait 2 source</a> — U.S. Congressman Zach Wamp (public domain).</li><li><a href="https://commons.wikimedia.org/wiki/File:Composer_Florence_Price.jpg" target="_blank" rel="noopener">Portrait 3 source</a> — George Nelidoff (public domain in the U.S.).</li></ul></details>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-35b57eaeb3814f04b2e3c362dbb260f7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2>2. Who am I?</h2>\n<p>Look at each portrait and read the clues. Choose a name from each list, then select <strong>Check answers</strong>. You can change your choices and try again.</p>\n<div id=\"wonder-women-quiz\">\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1rem;\">\n<div data-answer=\"Rosalind Franklin\" style=\"display: flex; flex-direction: column; padding: 1rem; border: 1px solid #767676; border-radius: .4rem;\">\n<h3>Portrait 1</h3>\n<img src=\"../960px-Rosalind-franklin-in-paris.jpg\" alt=\"Portrait 1\" style=\"display: block; width: 100%; height: 12rem; object-fit: contain; object-position: center; background-color: #f3f4f6; border-radius: .25rem;\" loading=\"lazy\" />\n<p>I used X-rays to study DNA. My research helped scientists understand its double-helix structure.</p>\n<label for=\"wonder-women-answer-1\" style=\"margin-top: auto;\">Choose a name for portrait 1</label>\n<select id=\"wonder-women-answer-1\" style=\"width: 100%;\"><option value=\"\">Select a name</option><option value=\"Florence Price\">Florence Price</option><option value=\"Julie Foudy\">Julie Foudy</option><option value=\"Rosalind Franklin\">Rosalind Franklin</option></select>\n<p class=\"answer-feedback\" aria-live=\"polite\"></p>\n</div>\n<div data-answer=\"Julie Foudy\" style=\"display: flex; flex-direction: column; padding: 1rem; border: 1px solid #767676; border-radius: .4rem;\">\n<h3>Portrait 2</h3>\n<img src=\"../Julie_Foudy_cropped.jpg\" alt=\"Portrait 2\" style=\"display: block; width: 100%; height: 12rem; object-fit: contain; object-position: center; background-color: #f3f4f6; border-radius: .25rem;\" loading=\"lazy\" />\n<p>I played midfield for the United States and helped my team win the 1999 Women’s World Cup.</p>\n<label for=\"wonder-women-answer-2\" style=\"margin-top: auto;\">Choose a name for portrait 2</label>\n<select id=\"wonder-women-answer-2\" style=\"width: 100%;\"><option value=\"\">Select a name</option><option value=\"Florence Price\">Florence Price</option><option value=\"Julie Foudy\">Julie Foudy</option><option value=\"Rosalind Franklin\">Rosalind Franklin</option></select>\n<p class=\"answer-feedback\" aria-live=\"polite\"></p>\n</div>\n<div data-answer=\"Florence Price\" style=\"display: flex; flex-direction: column; padding: 1rem; border: 1px solid #767676; border-radius: .4rem;\">\n<h3>Portrait 3</h3>\n<img src=\"../Composer_Florence_Price.jpg\" alt=\"Portrait 3\" style=\"display: block; width: 100%; height: 12rem; object-fit: contain; object-position: center; background-color: #f3f4f6; border-radius: .25rem;\" loading=\"lazy\" />\n<p>I wrote symphonies and chamber music. In 1933, the Chicago Symphony Orchestra performed my First Symphony.</p>\n<label for=\"wonder-women-answer-3\" style=\"margin-top: auto;\">Choose a name for portrait 3</label>\n<select id=\"wonder-women-answer-3\" style=\"width: 100%;\"><option value=\"\">Select a name</option><option value=\"Florence Price\">Florence Price</option><option value=\"Julie Foudy\">Julie Foudy</option><option value=\"Rosalind Franklin\">Rosalind Franklin</option></select>\n<p class=\"answer-feedback\" aria-live=\"polite\"></p>\n</div>\n</div>\n<p style=\"margin-top: 1rem;\"><button type=\"button\" class=\"btn btn-primary\" onclick=\"const quiz = this.closest(&#x27;#wonder-women-quiz&#x27;);\nlet score = 0;\nfor (const card of quiz.querySelectorAll(&#x27;[data-answer]&#x27;)) {\n  const choice = card.querySelector(&#x27;select&#x27;).value;\n  const correct = choice === card.dataset.answer;\n  if (correct) score++;\n  card.querySelector(&#x27;.answer-feedback&#x27;).textContent = correct ? &#x27;Correct!&#x27; : choice ? &#x27;Try again.&#x27; : &#x27;Choose a name.&#x27;;\n}\nquiz.querySelector(&#x27;.quiz-score&#x27;).textContent = score + &#x27; out of 3 correct.&#x27;;\">Check answers</button></p>\n<p class=\"quiz-score\" role=\"status\"></p>\n</div>\n<h2>3. Discuss and reflect</h2>\n<p>Which achievement was new to you? Why do some women’s achievements get less attention? What could we do to make one of these women’s stories better known? Share an example, listen to your classmates and build on their ideas.</p>\n<p>Before you leave, write one sentence in English naming a woman you learned about and explaining why her achievement matters.</p>\n<details><summary>Photo credits</summary><ul><li><a href=\"https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg\" target=\"_blank\" rel=\"noopener\">Portrait 1 source</a> — Cold Spring Harbor Laboratory (CC BY-SA 4.0).</li><li><a href=\"https://commons.wikimedia.org/wiki/File:Julie_Foudy_cropped.jpg\" target=\"_blank\" rel=\"noopener\">Portrait 2 source</a> — U.S. Congressman Zach Wamp (public domain).</li><li><a href=\"https://commons.wikimedia.org/wiki/File:Composer_Florence_Price.jpg\" target=\"_blank\" rel=\"noopener\">Portrait 3 source</a> — George Nelidoff (public domain in the U.S.).</li></ul></details>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxf5hyk5-x24ib0zmt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Session 2 – Looking for Wonder Woman</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Session 2 – Looking for Wonder Woman</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxf5hyk5-x24ib0zmt</odePageId>
+      <odeBlockId>block-mxf5malu-b0xtlcj4y</odeBlockId>
+      <blockName>Research your chosen woman</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf5hyk5-x24ib0zmt</odePageId>
+          <odeBlockId>block-mxf5malu-b0xtlcj4y</odeBlockId>
+          <odeIdeviceId>idevice-1796761858097-ihe7f2c7g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<div class="ww-session-intro">
+<figure><img src="../session-02-research.png" alt="Students comparing research notes with an archival photograph." style="display: block; width: 100%; height: auto;" /></figure>
+<p>Your team will choose a woman whose work changed science, sport or music. Your research will become the starting point for your museum exhibit.</p>
+</div>
+<ol class="ww-steps">
+<li><strong>Choose your subject.</strong> Form a team of three or four. Agree on a woman to research, confirm your choice with your teacher and decide who will find, check and organise the information.</li>
+<li><strong>Look for reliable evidence.</strong> Find at least two reliable sources, such as a museum, university, sports federation or archive. Check who published each source. Compare important names, dates and achievements across sources.</li>
+<li><strong>Use Gemini to help you search.</strong> Ask it for search terms or questions to investigate. Check any claim it suggests against your sources before adding it to your notes.</li>
+<li><strong>Write a shared research sheet in Google Docs.</strong> Use your own words. Record each source’s title, organisation and link next to the information you used.</li>
+</ol>
+<details><summary>Research sheet headings</summary><ul>
+<li><strong>Biography:</strong> Who was she, where did she live and what did she do?</li>
+<li><strong>Achievements:</strong> What did she discover, create or achieve?</li>
+<li><strong>Challenges:</strong> What obstacles did she face? What evidence supports this?</li>
+<li><strong>Legacy:</strong> Who benefited from her work, and why does it still matter?</li>
+</ul></details>
+<p class="ww-deliverable"><strong>By the end:</strong> Share one research sheet per team. Check that all four headings are covered and every important claim has a source.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796761858097-ihe7f2c7g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"ww-session-intro\">\n<figure><img src=\"../session-02-research.png\" alt=\"Students comparing research notes with an archival photograph.\" style=\"display: block; width: 100%; height: auto;\" /></figure>\n<p>Your team will choose a woman whose work changed science, sport or music. Your research will become the starting point for your museum exhibit.</p>\n</div>\n<ol class=\"ww-steps\">\n<li><strong>Choose your subject.</strong> Form a team of three or four. Agree on a woman to research, confirm your choice with your teacher and decide who will find, check and organise the information.</li>\n<li><strong>Look for reliable evidence.</strong> Find at least two reliable sources, such as a museum, university, sports federation or archive. Check who published each source. Compare important names, dates and achievements across sources.</li>\n<li><strong>Use Gemini to help you search.</strong> Ask it for search terms or questions to investigate. Check any claim it suggests against your sources before adding it to your notes.</li>\n<li><strong>Write a shared research sheet in Google Docs.</strong> Use your own words. Record each source’s title, organisation and link next to the information you used.</li>\n</ol>\n<details><summary>Research sheet headings</summary><ul>\n<li><strong>Biography:</strong> Who was she, where did she live and what did she do?</li>\n<li><strong>Achievements:</strong> What did she discover, create or achieve?</li>\n<li><strong>Challenges:</strong> What obstacles did she face? What evidence supports this?</li>\n<li><strong>Legacy:</strong> Who benefited from her work, and why does it still matter?</li>\n</ul></details>\n<p class=\"ww-deliverable\"><strong>By the end:</strong> Share one research sheet per team. Check that all four headings are covered and every important claim has a source.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxf5iejl-gkp6m2sbz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Session 3 – Women who changed the world</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Session 3 – Women who changed the world</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxf5iejl-gkp6m2sbz</odePageId>
+      <odeBlockId>block-mxf5lzrb-clxhnwhlu</odeBlockId>
+      <blockName>Write for a multilingual audience</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf5iejl-gkp6m2sbz</odePageId>
+          <odeBlockId>block-mxf5lzrb-clxhnwhlu</odeBlockId>
+          <odeIdeviceId>idevice-1796761844039-p3p2jusn1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<div class="ww-session-intro">
+<figure><img src="../session-03-multilingual-biography.png" alt="Students preparing a biography in three languages." style="display: block; width: 100%; height: auto;" /></figure>
+<p>Turn your research notes into a short biography that visitors can read in English, Spanish and French.</p>
+</div>
+<ol class="ww-steps">
+<li><strong>Choose the essential facts.</strong> Agree on the details a visitor should remember about your chosen woman, her work, the challenges she faced and her legacy.</li>
+<li><strong>Draft three versions in Google Docs.</strong> Write a short text in each language. Use clear sentences and keep the facts consistent across the versions. Adapt phrases that sound awkward when translated word for word.</li>
+<li><strong>Build a three-language glossary.</strong> Choose terms from your topic, such as the name of a technique, a sporting achievement or a musical form. Use an online dictionary such as WordReference to check each term in context. Set up three columns labelled <em>English</em>, <em>Spanish</em> and <em>French</em>.</li>
+<li><strong>Review each other’s work.</strong> Read all three versions and compare the names, dates and meaning. You can use Canva to prepare a clean layout once the texts are ready.</li>
+</ol>
+<p class="ww-deliverable"><strong>By the end:</strong> Save the three biographies and the glossary together. Check that the key facts match and the glossary terms are used in context.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796761844039-p3p2jusn1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"ww-session-intro\">\n<figure><img src=\"../session-03-multilingual-biography.png\" alt=\"Students preparing a biography in three languages.\" style=\"display: block; width: 100%; height: auto;\" /></figure>\n<p>Turn your research notes into a short biography that visitors can read in English, Spanish and French.</p>\n</div>\n<ol class=\"ww-steps\">\n<li><strong>Choose the essential facts.</strong> Agree on the details a visitor should remember about your chosen woman, her work, the challenges she faced and her legacy.</li>\n<li><strong>Draft three versions in Google Docs.</strong> Write a short text in each language. Use clear sentences and keep the facts consistent across the versions. Adapt phrases that sound awkward when translated word for word.</li>\n<li><strong>Build a three-language glossary.</strong> Choose terms from your topic, such as the name of a technique, a sporting achievement or a musical form. Use an online dictionary such as WordReference to check each term in context. Set up three columns labelled <em>English</em>, <em>Spanish</em> and <em>French</em>.</li>\n<li><strong>Review each other’s work.</strong> Read all three versions and compare the names, dates and meaning. You can use Canva to prepare a clean layout once the texts are ready.</li>\n</ol>\n<p class=\"ww-deliverable\"><strong>By the end:</strong> Save the three biographies and the glossary together. Check that the key facts match and the glossary terms are used in context.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxf5iyws-fukyw4dgl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Session 4 – Visual achievements and relevant data</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Session 4 – Visual achievements and relevant data</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxf5iyws-fukyw4dgl</odePageId>
+      <odeBlockId>block-mxf5le63-vy0rsg0tf</odeBlockId>
+      <blockName>Design an infographic</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf5iyws-fukyw4dgl</odePageId>
+          <odeBlockId>block-mxf5le63-vy0rsg0tf</odeBlockId>
+          <odeIdeviceId>idevice-1796761816058-nwr1be2zo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<div class="ww-session-intro">
+<figure><img src="../session-04-infographic.png" alt="A student arranging milestones and charts in an infographic." style="display: block; width: 100%; height: auto;" /></figure>
+<p>Make an infographic in Canva that lets a museum visitor understand your chosen woman’s achievements at a glance.</p>
+</div>
+<ol class="ww-steps">
+<li><strong>Choose your milestones.</strong> Start from your research sheet and select the most relevant dates, achievements or figures. Confirm each detail with your sources.</li>
+<li><strong>Choose a visual format.</strong> Use a timeline for events in order. If a comparison helps explain a discovery, record or achievement, add a simple chart. Label its units and data source so readers can interpret it.</li>
+<li><strong>Design for quick reading.</strong> Put her name in the heading, give each milestone a short caption and use readable type and clear contrast. Add the source of each image or data set you use.</li>
+<li><strong>Ask a classmate to read it.</strong> Find out what they understood first and what was unclear. Make any corrections before exporting.</li>
+</ol>
+<details style="margin: 0.75rem 0;"><summary><strong>Video tutorial links</strong></summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=36SIUe_mOZU" target="_blank" rel="noopener">Make an infographic in Canva (opens in a new tab)</a>. Use this video to choose a layout, organise your information and share the finished design.</li>
+</ul>
+</details>
+<p class="ww-deliverable"><strong>By the end:</strong> Export the infographic as an image or PDF. Check that the file opens and the captions and sources are readable at normal size.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796761816058-nwr1be2zo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"ww-session-intro\">\n<figure><img src=\"../session-04-infographic.png\" alt=\"A student arranging milestones and charts in an infographic.\" style=\"display: block; width: 100%; height: auto;\" /></figure>\n<p>Make an infographic in Canva that lets a museum visitor understand your chosen woman’s achievements at a glance.</p>\n</div>\n<ol class=\"ww-steps\">\n<li><strong>Choose your milestones.</strong> Start from your research sheet and select the most relevant dates, achievements or figures. Confirm each detail with your sources.</li>\n<li><strong>Choose a visual format.</strong> Use a timeline for events in order. If a comparison helps explain a discovery, record or achievement, add a simple chart. Label its units and data source so readers can interpret it.</li>\n<li><strong>Design for quick reading.</strong> Put her name in the heading, give each milestone a short caption and use readable type and clear contrast. Add the source of each image or data set you use.</li>\n<li><strong>Ask a classmate to read it.</strong> Find out what they understood first and what was unclear. Make any corrections before exporting.</li>\n</ol>\n<details style=\"margin: 0.75rem 0;\"><summary><strong>Video tutorial links</strong></summary>\n<ul>\n<li><a href=\"https://www.youtube.com/watch?v=36SIUe_mOZU\" target=\"_blank\" rel=\"noopener\">Make an infographic in Canva (opens in a new tab)</a>. Use this video to choose a layout, organise your information and share the finished design.</li>\n</ul>\n</details>\n<p class=\"ww-deliverable\"><strong>By the end:</strong> Export the infographic as an image or PDF. Check that the file opens and the captions and sources are readable at normal size.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxf5je19-khxses63v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Session 5 – Giving voice to women</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Session 5 – Giving voice to women</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxf5je19-khxses63v</odePageId>
+      <odeBlockId>block-mxf5l2ma-rspwpafw3</odeBlockId>
+      <blockName>Create a short audio or video</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf5je19-khxses63v</odePageId>
+          <odeBlockId>block-mxf5l2ma-rspwpafw3</odeBlockId>
+          <odeIdeviceId>idevice-1796761801089-xd07mmyq7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<div class="ww-session-intro">
+<figure><img src="../session-05-audio-video.png" alt="Two students recording an interview with a microphone and script." style="display: block; width: 100%; height: auto;" /></figure>
+<p>Bring your chosen woman’s story to life in a <strong>one- to two-minute</strong> imagined interview, podcast or short documentary video.</p>
+</div>
+<ol class="ww-steps">
+<li><strong>Pick a format and assign roles.</strong> Decide who will write, speak, record and edit. For a video, use Google Vids. For a podcast, use Audacity.</li>
+<li><strong>Write a short script.</strong> Introduce the woman, explain a key achievement and close by saying why it still matters. Base the details on your research. If you choose an imagined interview, introduce it as a dramatisation based on real events.</li>
+<li><strong>Rehearse and record.</strong> Time your rehearsal and speak clearly. You can narrate in English or French. If you make a video, consider adding captions so more visitors can follow it.</li>
+<li><strong>Listen back before exporting.</strong> Check the volume, the timing and the accuracy of the names and facts. Credit any music or images you use.</li>
+</ol>
+<details style="margin: 0.75rem 0;"><summary><strong>Video tutorial links</strong></summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=qwmu5GlThyw" target="_blank" rel="noopener">Start a video in Google Vids (opens in a new tab)</a>. Watch this if your team is making a video. Look for how to start a project and use the editing timeline.</li>
+<li><a href="https://msd.unimelb.edu.au/belt/technology/old/microstudio/audio-recording/editing-your-podcasts" target="_blank" rel="noopener">Edit a podcast in Audacity (opens in a new tab)</a>. Watch the clips on importing, cutting and exporting audio if your team is making a podcast.</li>
+</ul>
+</details>
+<p class="ww-deliverable"><strong>By the end:</strong> Save the recording and script. Play the exported file from start to finish to check that it works.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796761801089-xd07mmyq7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"ww-session-intro\">\n<figure><img src=\"../session-05-audio-video.png\" alt=\"Two students recording an interview with a microphone and script.\" style=\"display: block; width: 100%; height: auto;\" /></figure>\n<p>Bring your chosen woman’s story to life in a <strong>one- to two-minute</strong> imagined interview, podcast or short documentary video.</p>\n</div>\n<ol class=\"ww-steps\">\n<li><strong>Pick a format and assign roles.</strong> Decide who will write, speak, record and edit. For a video, use Google Vids. For a podcast, use Audacity.</li>\n<li><strong>Write a short script.</strong> Introduce the woman, explain a key achievement and close by saying why it still matters. Base the details on your research. If you choose an imagined interview, introduce it as a dramatisation based on real events.</li>\n<li><strong>Rehearse and record.</strong> Time your rehearsal and speak clearly. You can narrate in English or French. If you make a video, consider adding captions so more visitors can follow it.</li>\n<li><strong>Listen back before exporting.</strong> Check the volume, the timing and the accuracy of the names and facts. Credit any music or images you use.</li>\n</ol>\n<details style=\"margin: 0.75rem 0;\"><summary><strong>Video tutorial links</strong></summary>\n<ul>\n<li><a href=\"https://www.youtube.com/watch?v=qwmu5GlThyw\" target=\"_blank\" rel=\"noopener\">Start a video in Google Vids (opens in a new tab)</a>. Watch this if your team is making a video. Look for how to start a project and use the editing timeline.</li>\n<li><a href=\"https://msd.unimelb.edu.au/belt/technology/old/microstudio/audio-recording/editing-your-podcasts\" target=\"_blank\" rel=\"noopener\">Edit a podcast in Audacity (opens in a new tab)</a>. Watch the clips on importing, cutting and exporting audio if your team is making a podcast.</li>\n</ul>\n</details>\n<p class=\"ww-deliverable\"><strong>By the end:</strong> Save the recording and script. Play the exported file from start to finish to check that it works.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxf5jrs9-ypt14q719</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Session 6 – Create a digital museum</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Session 6 – Create a digital museum</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxf5jrs9-ypt14q719</odePageId>
+      <odeBlockId>block-mxf5ktj3-ebc80ac77</odeBlockId>
+      <blockName>Build your museum exhibit</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf5jrs9-ypt14q719</odePageId>
+          <odeBlockId>block-mxf5ktj3-ebc80ac77</odeBlockId>
+          <odeIdeviceId>idevice-1796761789311-xxji7f8xt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<div class="ww-session-intro">
+<figure><img src="../session-06-digital-museum.png" alt="A digital museum with galleries for science, sport and music." style="display: block; width: 100%; height: auto;" /></figure>
+<p>The class will build one <strong>Wonder Women</strong> museum in Genially. Your team will contribute an exhibit to the science, sport or music section.</p>
+</div>
+<ol class="ww-steps">
+<li><strong>Gather your work.</strong> Open your biographies, glossary, infographic and recording. Agree on a short exhibit title and a welcome sentence that introduces your subject.</li>
+<li><strong>Build your exhibit in Genially.</strong> Make the three language versions easy to find. Add the infographic and recording, with clear labels that tell visitors what will open or play.</li>
+<li><strong>Add an interactive element and a QR code.</strong> For example, use a hotspot to reveal a fact and link a QR code to the exhibit or the recording. Keep a clickable link alongside the code so visitors can use either one.</li>
+<li><strong>Test it as a visitor.</strong> Ask another team to open the exhibit, find the biography and play the recording. Check the QR code on a second device and confirm that the class can open any shared files.</li>
+</ol>
+<details style="margin: 0.75rem 0;"><summary><strong>Video tutorial links</strong></summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=yNh6-rwB7A0" target="_blank" rel="noopener">Create an interactive page in Genially (opens in a new tab)</a>. Use this video to find your way around the editor and add a clickable element to your museum exhibit.</li>
+</ul>
+</details>
+<p class="ww-deliverable"><strong>By the end:</strong> Your exhibit should be accessible from the correct section of the shared museum, with working media, interactive elements and links.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796761789311-xxji7f8xt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"ww-session-intro\">\n<figure><img src=\"../session-06-digital-museum.png\" alt=\"A digital museum with galleries for science, sport and music.\" style=\"display: block; width: 100%; height: auto;\" /></figure>\n<p>The class will build one <strong>Wonder Women</strong> museum in Genially. Your team will contribute an exhibit to the science, sport or music section.</p>\n</div>\n<ol class=\"ww-steps\">\n<li><strong>Gather your work.</strong> Open your biographies, glossary, infographic and recording. Agree on a short exhibit title and a welcome sentence that introduces your subject.</li>\n<li><strong>Build your exhibit in Genially.</strong> Make the three language versions easy to find. Add the infographic and recording, with clear labels that tell visitors what will open or play.</li>\n<li><strong>Add an interactive element and a QR code.</strong> For example, use a hotspot to reveal a fact and link a QR code to the exhibit or the recording. Keep a clickable link alongside the code so visitors can use either one.</li>\n<li><strong>Test it as a visitor.</strong> Ask another team to open the exhibit, find the biography and play the recording. Check the QR code on a second device and confirm that the class can open any shared files.</li>\n</ol>\n<details style=\"margin: 0.75rem 0;\"><summary><strong>Video tutorial links</strong></summary>\n<ul>\n<li><a href=\"https://www.youtube.com/watch?v=yNh6-rwB7A0\" target=\"_blank\" rel=\"noopener\">Create an interactive page in Genially (opens in a new tab)</a>. Use this video to find your way around the editor and add a clickable element to your museum exhibit.</li>\n</ul>\n</details>\n<p class=\"ww-deliverable\"><strong>By the end:</strong> Your exhibit should be accessible from the correct section of the shared museum, with working media, interactive elements and links.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxf5k3tx-vbg6zto4m</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Session 7 – Present your exhibit</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Session 7 – Present your exhibit</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxf5k3tx-vbg6zto4m</odePageId>
+      <odeBlockId>block-mxf5keko-2kx9szcrq</odeBlockId>
+      <blockName>Present, give feedback and reflect</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf5k3tx-vbg6zto4m</odePageId>
+          <odeBlockId>block-mxf5keko-2kx9szcrq</odeBlockId>
+          <odeIdeviceId>idevice-1796761769928-9krz8jdb7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<div class="ww-session-intro">
+<figure><img src="../session-07-presentation.png" alt="Students presenting an exhibit while a classmate takes notes." style="display: block; width: 100%; height: auto;" /></figure>
+<p>Guide your classmates through your exhibit and explain why your chosen woman deserves to be remembered.</p>
+</div>
+<ol class="ww-steps">
+<li><strong>Rehearse as a team.</strong> Decide who will introduce her, show a piece of evidence from the exhibit and explain her legacy. Make sure everyone has a speaking role.</li>
+<li><strong>Present your exhibit.</strong> Open your Genially page and point out a detail that shows the impact of her work. Be ready to answer a question from the class.</li>
+<li><strong>Give another team feedback.</strong> Use the peer assessment rubric on the <a href="evaluacion.html">Assessment page</a>. Give one specific example of something the team did well and one useful suggestion. Submit your feedback using the Google Form your teacher shares in Classroom.</li>
+<li><strong>Reflect on your own learning.</strong> What changed in how you think about women’s visibility in history? Name an example from the museum and one way you could help more people learn about it.</li>
+</ol>
+<p class="ww-deliverable"><strong>By the end:</strong> Check that you have presented your exhibit, submitted your peer feedback and written your own reflection in English.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796761769928-9krz8jdb7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"ww-session-intro\">\n<figure><img src=\"../session-07-presentation.png\" alt=\"Students presenting an exhibit while a classmate takes notes.\" style=\"display: block; width: 100%; height: auto;\" /></figure>\n<p>Guide your classmates through your exhibit and explain why your chosen woman deserves to be remembered.</p>\n</div>\n<ol class=\"ww-steps\">\n<li><strong>Rehearse as a team.</strong> Decide who will introduce her, show a piece of evidence from the exhibit and explain her legacy. Make sure everyone has a speaking role.</li>\n<li><strong>Present your exhibit.</strong> Open your Genially page and point out a detail that shows the impact of her work. Be ready to answer a question from the class.</li>\n<li><strong>Give another team feedback.</strong> Use the peer assessment rubric on the <a href=\"evaluacion.html\">Assessment page</a>. Give one specific example of something the team did well and one useful suggestion. Submit your feedback using the Google Form your teacher shares in Classroom.</li>\n<li><strong>Reflect on your own learning.</strong> What changed in how you think about women’s visibility in history? Name an example from the museum and one way you could help more people learn about it.</li>\n</ol>\n<p class=\"ww-deliverable\"><strong>By the end:</strong> Check that you have presented your exhibit, submitted your peer feedback and written your own reflection in English.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxf5my6y-3ixnk6yg5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Assessment</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Assessment</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxf5my6y-3ixnk6yg5</odePageId>
+      <odeBlockId>block-35c04ab7b83541289e7cc7db0f48d45f</odeBlockId>
+      <blockName>Assessment instruments</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf5my6y-3ixnk6yg5</odePageId>
+          <odeBlockId>block-35c04ab7b83541289e7cc7db0f48d45f</odeBlockId>
+          <odeIdeviceId>idevice-946256d194444d9b98de19c8737fb833</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<p>Use the checklist to track your progress and the rubrics to see how your work and your team’s presentation will be assessed.</p>
+<iframe src="../Wonder_Women_Assessment_Instruments.pdf" title="Wonder Women assessment instruments (PDF)" style="display: block; width: 100%; height: 75vh; min-height: 420px; border: 1px solid #767676;"></iframe>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-946256d194444d9b98de19c8737fb833","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Use the checklist to track your progress and the rubrics to see how your work and your team’s presentation will be assessed.</p>\n<iframe src=\"../Wonder_Women_Assessment_Instruments.pdf\" title=\"Wonder Women assessment instruments (PDF)\" style=\"display: block; width: 100%; height: 75vh; min-height: 420px; border: 1px solid #767676;\"></iframe>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxf4x2rr-vy2w8awuz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Resources</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Resources</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxf4x2rr-vy2w8awuz</odePageId>
+      <odeBlockId>block-e8eef58ba3614cccb38de1ffec677067</odeBlockId>
+      <blockName>Project Padlet</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf4x2rr-vy2w8awuz</odePageId>
+          <odeBlockId>block-e8eef58ba3614cccb38de1ffec677067</odeBlockId>
+          <odeIdeviceId>idevice-794823648b874bfbaa7ea96c7ebdc409</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<div class="padlet-embed" style="border:1px solid rgba(0,0,0,0.1);border-radius:2px;box-sizing:border-box;overflow:hidden;position:relative;width:100%;background:#F4F4F4">
+<p style="padding:0;margin:0"><iframe title="Wonder Women project Padlet" src="https://padlet.com/embed/s025pkaj9o94sxtp5v94" allow="camera;microphone;geolocation;display-capture;clipboard-write" style="width:100%;height:608px;display:block;padding:0;margin:0;border:0"></iframe></p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-794823648b874bfbaa7ea96c7ebdc409","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"padlet-embed\" style=\"border:1px solid rgba(0,0,0,0.1);border-radius:2px;box-sizing:border-box;overflow:hidden;position:relative;width:100%;background:#F4F4F4\">\n<p style=\"padding:0;margin:0\"><iframe title=\"Wonder Women project Padlet\" src=\"https://padlet.com/embed/s025pkaj9o94sxtp5v94\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" style=\"width:100%;height:608px;display:block;padding:0;margin:0;border:0\"></iframe></p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxf5narz-7efkjbvjp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Teaching guide</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Teaching guide</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxf5narz-7efkjbvjp</odePageId>
+      <odeBlockId>block-8126a2c66d38453385b641a17de442e0</odeBlockId>
+      <blockName>Teaching guide</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxf5narz-7efkjbvjp</odePageId>
+          <odeBlockId>block-8126a2c66d38453385b641a17de442e0</odeBlockId>
+          <odeIdeviceId>idevice-a8a5bf7fdff04cf08ea31c53b7fa4f7d</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+<p>Consult the guide for the assessment criteria, groupings, timings and digital tools for each session.</p>
+<iframe src="../Wonder_Women_Teaching_Guide.pdf" title="Wonder Women teaching guide (PDF)" style="display: block; width: 100%; height: 75vh; min-height: 420px; border: 1px solid #767676;"></iframe>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-a8a5bf7fdff04cf08ea31c53b7fa4f7d","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Consult the guide for the assessment criteria, groupings, timings and digital tools for each session.</p>\n<iframe src=\"../Wonder_Women_Teaching_Guide.pdf\" title=\"Wonder Women teaching guide (PDF)\" style=\"display: block; width: 100%; height: 75vh; min-height: 420px; border: 1px solid #767676;\"></iframe>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-deb983ecc0d349ab9feba652ac5f4cd6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Download the resource</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty><key>titlePage</key><value>Download the resource</value></odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-deb983ecc0d349ab9feba652ac5f4cd6</odePageId>
+      <odeBlockId>block-69ce07ef67484f868acc6452cca69f47</odeBlockId>
+      <blockName>Download the source file</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-deb983ecc0d349ab9feba652ac5f4cd6</odePageId>
+          <odeBlockId>block-69ce07ef67484f868acc6452cca69f47</odeBlockId>
+          <odeIdeviceId>idevice-b67ca6aca3c840eab7c4da67a4d2f768</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions">
+<table class="exe-table exe-package-info"><caption>About this educational resource</caption><tbody><tr><th scope="row">Title</th><td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Wonder Women</span></td></tr><tr><th scope="row">Description</th><td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">An interdisciplinary project for Year 10 (4º ESO) about women who changed science, sport and music.</span></td></tr><tr><th scope="row">Author</th><td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Esther García Castillero</span></td></tr><tr><th scope="row">Licence</th><td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td></tr></tbody></table>
+<p>Open the downloaded file in <a href="https://exelearning.net/">eXeLearning</a> to adapt the project.</p>
+</div>
+<p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#144844;color:#ffffff;">Download the editable .elpx file</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
